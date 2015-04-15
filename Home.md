@@ -1,3 +1,4 @@
+<a href="http://www.tanjiti.com/modsecurity_crs.html">来源</a>
 <div>
 <div style="word-wrap: break-word; -webkit-nbsp-mode: space; -webkit-line-break: after-white-space;"><div style="line-height: 28px; text-align: left; font-size: 32px;">1.基础规则集</div><div style="line-height: 28px; font-size: 16px; text-align: left;"><table border="1" cellpadding="1" cellspacing="1" width="80%"><tbody><tr><td>&nbsp;modsecurity_crs_20_protocol_violations.conf</td><td>24条规则&nbsp;<br><div><table border="1" cellpadding="2" cellspacing="0" width="100%"><tbody><tr><td valign="top">960911</td><td valign="top">阶段1检测，不符合规范的HTTP Request Line</td></tr><tr><td valign="top">981227</td><td valign="top">阶段5检测，WEBSERVER_ERROR_LOG 服务器错误<br>
 Invalid URI in request</td></tr><tr><td valign="top">960000</td><td valign="top">阶段2检测，异常的文件名，文件名包含<br>
